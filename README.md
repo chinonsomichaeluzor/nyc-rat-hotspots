@@ -22,6 +22,12 @@ The coverage-aware group had **1.82 times** the detection rate across eligible d
 
 ## Explore the dashboards
 
+![Hidden Hotspots](assets/dashboard-01-hidden-hotspots.png)
+
+![Patterns and Persistence](assets/dashboard-02-patterns-and-persistence.png)
+
+![Inspection Priorities](assets/dashboard-03-inspection-priorities.png)
+
 Download the packaged workbook and open it in Tableau Desktop. Use the Window menu to select a dashboard.
 
 1. **Hidden Hotspots** — Select a district on the map or scatterplot to compare complaint rates, inspection findings and borough coverage.
