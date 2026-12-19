@@ -2,6 +2,8 @@
 
 **Chinonso Michael-Uzor · Python and Tableau · 2022–2025**
 
+*BAIT 518 — Data Visualization | UBC Sauder MBAN | Fall 2026*
+
 Where might a complaint-driven inspection strategy miss rat activity? Across 59 NYC community districts, **12 districts** had relatively few complaints per resident but a high share of initial inspections with evidence of rats. The analysis compares 153,414 complaints with 607,363 initial inspections, including 132,052 positive findings.
 
 [Explore the notebook](analysis.ipynb) · [Download the Tableau workbook](NYC_Rat_Inspection_Analytics.twbx) · [Browse the district data](tableau_export/district_analysis.csv)
@@ -64,3 +66,7 @@ To explore interactively, activate the environment, install JupyterLab with `pyt
 The reproducible workflow starts with grouped counts. Raw municipal records and individual property identifiers are excluded. The [data notes](data/README.md) document source limitations, the ranking tie rule and optional preparation from cleaned files. The packaged workbook is a snapshot and remains unchanged on rerun.
 
 This independent analysis builds on a collaborative graduate project. The notebook documents the validation, sensitivity checks and scoring methodology.
+
+Originally completed as a team project for BAIT 518 — Data Visualization at UBC Sauder. This portfolio version extends the original work through additional analytical validation, AI-assisted reconstruction and interactive dashboard development.
+
+
