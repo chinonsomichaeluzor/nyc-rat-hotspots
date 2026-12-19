@@ -1,0 +1,4 @@
+treatment,visits,positives,borough_conflicts
+All records,607363,132052,12
+First record per job ID,607306,132031,12
+Exclude repeated job IDs,607249,132008,12

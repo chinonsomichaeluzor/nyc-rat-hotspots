@@ -1,0 +1,19 @@
+.DS_Store
+.~*
+*.twbr
+.env*
+.jupyter*
+.ipynb_checkpoints/
+anaconda_projects/
+__pycache__/
+.venv/
+tableau_data/
+presentation_data/
+Presentation Group 7/
+*.ipynb.ipynb
+/*.html
+/analyze_rat_data.py
+/build_presentation_data.py
+/clean_rat_data.py
+
+/build/
